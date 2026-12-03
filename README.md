@@ -1,6 +1,6 @@
 # Kunaddo Design Studio · Portfolio Website
 
-Front-end code from the portfolio website of **Kunaddo Design Studio**, the web design studio of [Jeremiah Alagbe](https://github.com/contactkunaddotech-ctrl), Squarespace Circle Silver Partner, Lagos, Nigeria.
+Front-end code from the portfolio website of **Kunaddo Design Studio**, the web design studio of [Jeremiah Alagbe](https://github.com/KunaddoDesignStudio), Squarespace Circle Silver Partner, Lagos, Nigeria.
 
 **Live site:** [kunaddo-studio.pages.dev](https://kunaddo-studio.pages.dev/)
 
